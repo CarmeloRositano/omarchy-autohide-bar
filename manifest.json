@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "carmelo.autohide-bar",
+  "name": "Custom Bar Autohide",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "description": "Autohide the bar when not hovered.",
+  "license": "MIT",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
