@@ -3,7 +3,7 @@
   "id": "carmelo.autohide-bar",
   "name": "Custom Bar Autohide",
   "version": "1.0.0",
-  "author": "Your Name",
+  "author": "Carmelo Rositano",
   "description": "Autohide the bar when not hovered.",
   "license": "MIT",
   "kinds": [
