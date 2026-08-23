@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "carmelo.autohide-bar",
-  "name": "Custom Bar Autohide",
+  "name": "Autohide Bar",
   "version": "1.0.0",
   "author": "Carmelo Rositano",
   "description": "Autohide the bar when not hovered.",
